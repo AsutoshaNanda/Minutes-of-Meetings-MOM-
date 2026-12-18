@@ -131,8 +131,8 @@ This project provides both a **single-model implementation** (original version) 
 ### Step 1: Clone the Repository
 
 ```bash
-git clone https://github.com/AsutoshaNanda/Minutes-of-Meetings-MOM.git
-cd Minutes-of-Meetings-MOM
+git clone https://github.com/AsutoshaNanda/Minutes-Of-Meetings-MOM.git
+cd Minutes-Of-Meetings-MOM
 ```
 
 ### Step 2: Choose Your Implementation
